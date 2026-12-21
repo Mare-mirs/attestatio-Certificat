@@ -10,6 +10,7 @@ version = 1.0.0
 
 # Pas de python-docx / lxml : le .docx est généré par docx_writer.py (zipfile)
 requirements = python3,kivy==2.3.0,kivymd==1.2.0,pillow,pygments,pyjnius,android
+p4a.branch = v2024.01.21
 
 orientation = portrait
 fullscreen = 0
