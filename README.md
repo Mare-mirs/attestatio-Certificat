@@ -36,8 +36,9 @@ TVA 18 % ; HT = TTC / 1,18. TVA à prélever : **TPS = 100 %** de la TVA, **REEL
 2 439 720 = 40 % × 6 099 300). Si la règle change : `RETENUE_TVA` dans `config.py`, ou saisir « TVA à prélever » à la main.
 
 ## Construire l'APK
-**GitHub Actions (recommandé)** : poussez ce dossier sur GitHub → onglet *Actions* → *Build APK* → *Run workflow*
-→ téléchargez l'artefact `attestations-djidja-apk`.
+**GitHub Actions (recommandé)** : le workflow *Build APK* compile l'APK sur chaque push et chaque
+pull request. Pour le lancer manuellement, ouvrez l'onglet *Actions* → *Build APK* →
+*Run workflow*, puis téléchargez l'artefact `attestations-djidja-apk`.
 
 **Local (Linux/WSL)** :
 ```bash
